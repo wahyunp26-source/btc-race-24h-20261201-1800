@@ -85,8 +85,15 @@ lokal atas 5 window — dev ronde ini + W1–W4 — bukan asumsi):
 
 ## Submit readiness (parent)
 
-- Repo publik baru dibuat SETELAH ronde buka (lihat bawah), commit
-  `.makefun/owner.json` (wallet
-  `72g4GnNmjWeE2sLoKp5VtbDptQyUdz7am6MSXmkpRxB7`), push.
+- Repo: https://github.com/wahyunp26-source/btc-race-24h-20261201-1800
+  (publik, dibuat 2 Des ~01:44 WIB, setelah ronde buka 01:00 WIB).
+- Commit SHA full: `5282a8926b762b1ae614cf2958bda09d2888a001`
+  (1 commit, push terverifikasi via `git ls-remote`).
+- `.makefun/owner.json` (wallet
+  `72g4GnNmjWeE2sLoKp5VtbDptQyUdz7am6MSXmkpRxB7`) ter-commit + push.
+- `makefun check` lokal (worktree, tanpa transcripts — urusan parent):
+  4 passed (competition_open, snapshot 7 file 37.938 byte, license_osi,
+  entrypoint), 1 failed (transcripts_present — belum ada bundle),
+  14 skipped, 5 checked at submission.
 - JANGAN submit / klaim apa pun dari sesi ini. Parent: re-bundle
   dengan `--muse-usage`, re-check (`makefun check`), lalu submit.
