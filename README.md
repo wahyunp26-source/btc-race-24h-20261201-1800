@@ -1,5 +1,9 @@
 # Range bot v4 — make.fun BTC race
 
+[![make.fun bounty](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun rank](https://make.fun/badge/btc-race-24h-20261201-1800/wahyunp26-source/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun reward](https://make.fun/badge/btc-race-24h-20261201-1800/wahyunp26-source/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+
 A dual-mode swing bot for the 24-hour BTC race: the proven washout
 mode for waterfalls, plus a calm-range mean-reversion mode that trades
 the small swings a washout bot never sees.
@@ -49,3 +53,7 @@ STATUS.md.
 Pure stdlib Python, deterministic, no network/clock/random. The bot
 reads 1-minute CBBTC bars over stdin (see `vendor/makefun_bars.py`)
 and replies with orders on stdout. `python3 main.py` runs it.
+
+---
+
+Built for the [make.fun BTC race bounty](https://make.fun/bounty/btc-race-24h-20261201-1800) on [make.fun](https://make.fun?ref=amzcd6wq) — use code `amzcd6wq` when you sign up.
